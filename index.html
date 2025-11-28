@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyFlow Premium</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <h1>StudyFlow</h1>
+    <div class="auth-buttons">
+      <button id="loginBtn">Login with Google</button>
+      <button id="logoutBtn" style="display:none;">Logout</button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="card dashboard-card">
+      <h2>📚 Your Study Plan</h2>
+      <textarea id="studyData" placeholder="Write your study plan here..."></textarea>
+      <div class="btn-group">
+        <button id="saveBtn" class="btn-primary">Save to Cloud</button>
+        <button id="loadBtn" class="btn-primary">Load Saved Plan</button>
+      </div>
+    </section>
+
+    <!-- AI Assistant -->
+    <section class="card ai-card">
+      <h2>🤖 AI Study Assistant</h2>
+      <textarea id="aiInput" placeholder="Ask anything about studies..."></textarea>
+      <button id="askAI" class="btn-primary">Ask AI</button>
+      <div id="aiResponse" class="ai-response"></div>
+    </section>
+  </main>
+
+  <script type="module" src="./firebase.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
